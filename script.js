@@ -42,7 +42,6 @@
         // Ensures the base image has loaded before proceeding
         baseImg.addEventListener("load", () => 
         {
-            console.log("xxdd")
             document.body.insertAdjacentHTML(
                 `afterbegin`,
                 `
